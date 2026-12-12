@@ -5,14 +5,25 @@ using DalFacade.DalApi;
 
 namespace Dal
 {
-    public class DalList : IDal
+    internal sealed class DalList : IDal
     {
-        public IQuestion Questions => new QuestionImplementation();
+        private static readonly DalList instance = new DalList();
+    public static DalList Instance
+    {
+        get
+        {
+            return  instance;
+        }
+    }
+
+    public IQuestion Questions => new QuestionImplementation();
 
         public ITest Tests => new TestImplementation();
         public IAnswer Answers => new AnswerImplementation();
 
         public IStudent Students => new StudentImplementation();
-        public IStudentQuestion StudentQuestions => new StudentQuestionImplementation();
-    }
+		public IStudentQuestion StudentQuestions => new StudentQuestionImplementation();
+
+		private DalList() {}
+	}
 }

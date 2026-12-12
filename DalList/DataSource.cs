@@ -1,6 +1,5 @@
 ﻿using DalFacade.DO;
 using DalFacade.DalApi;
-
 namespace Dal
 {
     internal static class DataSource
@@ -20,13 +19,13 @@ namespace Dal
             //student
             internal const int StudentId = 10;
             private static int _studentId = StudentId;
-            internal static int NextStudent => _studentId++;
+            internal static int NextStudentId => _studentId++;
 
 
             //question
             internal const int QuestionId = 1;
             private static int _questionId = QuestionId;
-            internal static int NextQuestion => _questionId++;
+            internal static int NextQuestionId => _questionId++;
 
 
 
@@ -34,7 +33,7 @@ namespace Dal
             //test
             internal const int TestId = 100;
             private static int _testId = TestId;
-            internal static int NextTest => _testId++;
+            internal static int NextTestId => _testId++;
 
 
 
@@ -42,17 +41,16 @@ namespace Dal
             //answer
             internal const int AnswerId = 1;
             private static int _answerId = AnswerId;
-            internal static int NextAnswer => _answerId++;
+            internal static int NextAnswerId => _answerId++;
 
 
 
             //student question
             internal const int StudentQuestionId = 99;
             private static int _studentQuestionId = StudentQuestionId;
-            internal static int NextStudentQuestion => _studentQuestionId++;
+            internal static int NextStudentQuestionId => _studentQuestionId++;
 
-            public static int NextTestId { get; internal set; }
-        }
+      }
     }
 }
 

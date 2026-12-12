@@ -1,14 +1,15 @@
 ﻿using System.Data.Common;
 using Dal;
+using DalApi;
 using DalFacade.DalApi;
 using DalFacade.DO;
 
-    namespace DalTest
-    {
+namespace DalTest
+{
     public static class Initialization
     {
 
-        private static IDal s_dal;
+        private static IDal s_dal = Factory.Get;
 
         public static void createTest()
         {
@@ -46,40 +47,40 @@ using DalFacade.DO;
         public static void createStudent()
         {
 
-            // מבחן מזהה 1 (MATH)
-            s_dal.Students.Create(new Student(301111111, "John Smith", 1, 90));
-            s_dal.Students.Create(new Student(301111112, "Emma Johnson", 1, 85));
-            s_dal.Students.Create(new Student(301111113, "Michael Brown", 1, 78));
-            s_dal.Students.Create(new Student(301111114, "Sarah Davis", 1, 92));
-            s_dal.Students.Create(new Student(301111115, "David Wilson", 1, 88));
+            // מבחן מזהה 100 (MATH)
+            s_dal.Students.Create(new Student(301111111, "John Smith", 100, 90));
+            s_dal.Students.Create(new Student(301111112, "Emma Johnson", 100, 85));
+            s_dal.Students.Create(new Student(301111113, "Michael Brown", 100, 78));
+            s_dal.Students.Create(new Student(301111114, "Sarah Davis", 100, 92));
+            s_dal.Students.Create(new Student(301111115, "David Wilson", 100, 88));
 
-            // מבחן מזהה 2 (ENGLISH)
-            s_dal.Students.Create(new Student(302222221, "James Miller", 2, 95));
-            s_dal.Students.Create(new Student(302222222, "Jessica Taylor", 2, 84));
-            s_dal.Students.Create(new Student(302222223, "Daniel Anderson", 2, 91));
-            s_dal.Students.Create(new Student(302222224, "Ashley Thomas", 2, 76));
-            s_dal.Students.Create(new Student(302222225, "Matthew Jackson", 2, 89));
+            // מבחן מזהה 101 (ENGLISH)
+            s_dal.Students.Create(new Student(302222221, "James Miller", 101, 95));
+            s_dal.Students.Create(new Student(302222222, "Jessica Taylor", 101, 84));
+            s_dal.Students.Create(new Student(302222223, "Daniel Anderson", 101, 91));
+            s_dal.Students.Create(new Student(302222224, "Ashley Thomas", 101, 76));
+            s_dal.Students.Create(new Student(302222225, "Matthew Jackson", 101, 89));
 
-            // מבחן מזהה 3 (GEOGRAPHY)
-            s_dal.Students.Create(new Student(303333331, "Joshua White", 3, 82));
-            s_dal.Students.Create(new Student(303333332, "Amanda Harris", 3, 94));
-            s_dal.Students.Create(new Student(303333333, "Andrew Martin", 3, 87));
-            s_dal.Students.Create(new Student(303333334, "Megan Clark", 3, 90));
-            s_dal.Students.Create(new Student(303333335, "Ryan Lewis", 3, 83));
+            // מבחן מזהה 102 (GEOGRAPHY)
+            s_dal.Students.Create(new Student(303333331, "Joshua White", 102, 82));
+            s_dal.Students.Create(new Student(303333332, "Amanda Harris", 102, 94));
+            s_dal.Students.Create(new Student(303333333, "Andrew Martin", 102, 87));
+            s_dal.Students.Create(new Student(303333334, "Megan Clark", 102, 90));
+            s_dal.Students.Create(new Student(303333335, "Ryan Lewis", 102, 83));
 
-            // מבחן מזהה 4 (GRAMMAR)
-            s_dal.Students.Create(new Student(304444441, "Nicholas Robinson", 4, 86));
-            s_dal.Students.Create(new Student(304444442, "Nicole Walker", 4, 93));
-            s_dal.Students.Create(new Student(304444443, "Brandon Young", 4, 79));
-            s_dal.Students.Create(new Student(304444444, "Samantha Allen", 4, 95));
-            s_dal.Students.Create(new Student(304444445, "Tyler King", 4, 88));
+            // מבחן מזהה 103 (GRAMMAR)
+            s_dal.Students.Create(new Student(304444441, "Nicholas Robinson", 103, 86));
+            s_dal.Students.Create(new Student(304444442, "Nicole Walker", 103, 93));
+            s_dal.Students.Create(new Student(304444443, "Brandon Young", 103, 79));
+            s_dal.Students.Create(new Student(304444444, "Samantha Allen", 103, 95));
+            s_dal.Students.Create(new Student(304444445, "Tyler King", 103, 88));
 
-            // מבחן מזהה 5 (TECHNOLOGY)
-            s_dal.Students.Create(new Student(305555551, "Justin Wright", 5, 98));
-            s_dal.Students.Create(new Student(305555552, "Rachel Scott", 5, 91));
-            s_dal.Students.Create(new Student(305555553, "Christian Green", 5, 84));
-            s_dal.Students.Create(new Student(305555554, "Lauren Baker", 5, 90));
-            s_dal.Students.Create(new Student(305555555, "Ethan Adams", 5, 92));
+            // מבחן מזהה 104 (TECHNOLOGY)
+            s_dal.Students.Create(new Student(305555551, "Justin Wright", 104, 98));
+            s_dal.Students.Create(new Student(305555552, "Rachel Scott", 104, 91));
+            s_dal.Students.Create(new Student(305555553, "Christian Green", 104, 84));
+            s_dal.Students.Create(new Student(305555554, "Lauren Baker", 104, 90));
+            s_dal.Students.Create(new Student(305555555, "Ethan Adams", 104, 92));
 
         }
         public static void createQuestion()
@@ -110,5 +111,14 @@ using DalFacade.DO;
             s_dal.Questions.Create(new Question(0, ExamTopicQuestion.TECHNOLOGY, "מה ראשי התיבות של שפת המסדי נתונים SQL?", 19));
             s_dal.Questions.Create(new Question(0, ExamTopicQuestion.TECHNOLOGY, "איזה רכיב נחשב ל'מוח' של המחשב?", 20));
         }
+
+
+        public static void Initialize()
+        {
+            createTest();
+            createAnswer();
+            createStudent();
+            createQuestion();
+        }
     }
-    }
+}

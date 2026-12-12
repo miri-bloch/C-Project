@@ -1,5 +1,9 @@
 <Solution>
+  <Folder Name="/xml/">
+    <File Path="xml/dal-config.xml.txt" />
+  </Folder>
   <Project Path="DalFacade/DalFacade.csproj" Id="b148ac70-3033-480b-ba2b-ee66d3b9d817" />
   <Project Path="DalList/DalList.csproj" Id="b27d5cc1-f082-4ef4-a5c2-bebb9a398f82" />
   <Project Path="DalTest/DalTest.csproj" />
+  <Project Path="Tools/Tools.csproj" Id="d1d78e61-aa3b-40b9-b963-bf08797f71ae" />
 </Solution>
