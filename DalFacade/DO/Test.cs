@@ -7,7 +7,7 @@ namespace DalFacade.DO
     public record Test
     (
         int Id,
-        ExamTopicTest ExamTopic,
+        ExamTopic ExamTopic,
         DateTime Date,
         int NumOfQuestions
     )

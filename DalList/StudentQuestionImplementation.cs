@@ -38,11 +38,17 @@ namespace Dal
 
 
         // Read a student-question association from the data source by its ID
-        public StudentQuestion? Read(int id)
+          public StudentQuestion? Read(Func<StudentQuestion, bool> filter)
+    {
+        LogManager.WriteToLog(MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name, $"Reading question-student association with filter");
+        StudentQuestion q = DataSource.StudentQuestions.FirstOrDefault<StudentQuestion  >(filter);
+        if (q != null)
         {
-            
-            return null;
+            LogManager.WriteToLog(MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name, $"QuestionStudent association with det read successfully");
+            return q;
         }
+        throw new NotFoundIdException($"QuestionStudent not found.");
+    }
 
 
 

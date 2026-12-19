@@ -13,11 +13,11 @@ namespace DalTest
 
         public static void createTest()
         {
-            s_dal.Tests.Create(new Test(0, ExamTopicTest.MATH, new DateTime(2027, 10, 12), 10));
-            s_dal.Tests.Create(new Test(0, ExamTopicTest.ENGLISH, new DateTime(2027, 8, 23), 10));
-            s_dal.Tests.Create(new Test(0, ExamTopicTest.GEOGRAPHY, new DateTime(2027, 7, 30), 10));
-            s_dal.Tests.Create(new Test(0, ExamTopicTest.GRAMMAR, new DateTime(2027, 9, 5), 10));
-            s_dal.Tests.Create(new Test(0, ExamTopicTest.TECHNOLOGY, new DateTime(2027, 6, 25), 10));
+            s_dal.Tests.Create(new Test(0, ExamTopic.Math, new DateTime(2027, 10, 12), 10));
+            s_dal.Tests.Create(new Test(0, ExamTopic.English, new DateTime(2027, 8, 23), 10));
+            s_dal.Tests.Create(new Test(0, ExamTopic.Geography, new DateTime(2027, 7, 30), 10));
+            s_dal.Tests.Create(new Test(0, ExamTopic.Grammar, new DateTime(2027, 9, 5), 10));
+            s_dal.Tests.Create(new Test(0, ExamTopic.Technology, new DateTime(2027, 6, 25), 10));
         }
 
         public static void createAnswer()
@@ -86,30 +86,30 @@ namespace DalTest
         public static void createQuestion()
         {
             // --- אתחול שאלות למערכת (לפחות 20 שאלות בנושאים שונים) ---
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.MATH, "מהו שורש המספר 144?", 1));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.MATH, "פתור את המשוואה: 3x + 6 = 15", 2));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.MATH, "מהו הערך של 15 אחוז מתוך 200?", 3));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.MATH, "מהו הערך של הפאי מעוגל לשני מקומות אחרי הנקודה?", 4));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.MATH, "כמה זה 7 כפול 8?", 5));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.MATH, "כמה זה 50 חלקי 5?", 6));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.MATH, "מהי תוצאת החזקה 9 בריבוע?", 7));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Math, "מהו שורש המספר 144?", 1));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Math, "פתור את המשוואה: 3x + 6 = 15", 2));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Math, "מהו הערך של 15 אחוז מתוך 200?", 3));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Math, "מהו הערך של הפאי מעוגל לשני מקומות אחרי הנקודה?", 4));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Math, "כמה זה 7 כפול 8?", 5));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Math, "כמה זה 50 חלקי 5?", 6));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Math, "מהי תוצאת החזקה 9 בריבוע?", 7));
 
             // שאלות באנגלית 
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.ENGLISH, "What is the past tense of the verb 'run'?", 8));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.ENGLISH, "Complete the sentence: She ___ to the store yesterday.", 9));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.ENGLISH, "What is a synonym for the word 'happy'?", 10));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.ENGLISH, "What is the opposite of the word 'ancient'?", 11));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.ENGLISH, "Spell the plural form of the noun 'dictionary'.", 12));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.ENGLISH, "What is the antonym of 'difficult'?", 13));
+            s_dal.Questions.Create(new Question(0, ExamTopic.English, "What is the past tense of the verb 'run'?", 8));
+            s_dal.Questions.Create(new Question(0, ExamTopic.English, "Complete the sentence: She ___ to the store yesterday.", 9));
+            s_dal.Questions.Create(new Question(0, ExamTopic.English, "What is a synonym for the word 'happy'?", 10));
+            s_dal.Questions.Create(new Question(0, ExamTopic.English, "What is the opposite of the word 'ancient'?", 11));
+            s_dal.Questions.Create(new Question(0, ExamTopic.English, "Spell the plural form of the noun 'dictionary'.", 12));
+            s_dal.Questions.Create(new Question(0, ExamTopic.English, "What is the antonym of 'difficult'?", 13));
 
             // שאלות בטכנולוגיה 
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.TECHNOLOGY, "מה ראשי התיבות של המונח CPU?", 14));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.TECHNOLOGY, "איזה מבנה נתונים פועל לפי עיקרון נכנס ראשון יוצא ראשון (FIFO)?", 15));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.TECHNOLOGY, "מהו סיומת קבצי קוד מקור בשפת C#?", 16));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.TECHNOLOGY, "מה ראשי התיבות של זיכרון ה-RAM?", 17));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.TECHNOLOGY, "איזה פרוטוקול משמש בעיקר לאבטחת אתרי אינטרנט?", 18));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.TECHNOLOGY, "מה ראשי התיבות של שפת המסדי נתונים SQL?", 19));
-            s_dal.Questions.Create(new Question(0, ExamTopicQuestion.TECHNOLOGY, "איזה רכיב נחשב ל'מוח' של המחשב?", 20));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Technology, "מה ראשי התיבות של המונח CPU?", 14));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Technology, "איזה מבנה נתונים פועל לפי עיקרון נכנס ראשון יוצא ראשון (FIFO)?", 15));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Technology, "מהו סיומת קבצי קוד מקור בשפת C#?", 16));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Technology, "מה ראשי התיבות של זיכרון ה-RAM?", 17));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Technology, "איזה פרוטוקול משמש בעיקר לאבטחת אתרי אינטרנט?", 18));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Technology, "מה ראשי התיבות של שפת המסדי נתונים SQL?", 19));
+            s_dal.Questions.Create(new Question(0, ExamTopic.Technology, "איזה רכיב נחשב ל'מוח' של המחשב?", 20));
         }
 
 

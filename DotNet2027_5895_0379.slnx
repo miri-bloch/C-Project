@@ -2,6 +2,8 @@
   <Folder Name="/xml/">
     <File Path="xml/dal-config.xml.txt" />
   </Folder>
+  <Project Path="BL/BL.csproj" Id="14c8cb53-c21b-4c98-a8dd-ffd99cc4b0c9" />
+  <Project Path="BlTest/BlTest.csproj" Id="a8262105-9632-4e15-8f10-1228a64753e5" />
   <Project Path="DalFacade/DalFacade.csproj" Id="b148ac70-3033-480b-ba2b-ee66d3b9d817" />
   <Project Path="DalList/DalList.csproj" Id="b27d5cc1-f082-4ef4-a5c2-bebb9a398f82" />
   <Project Path="DalTest/DalTest.csproj" />

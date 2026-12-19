@@ -7,7 +7,7 @@ namespace DalFacade.DO
     public record Question
     (
         int Id,
-        ExamTopicQuestion Topic,
+        ExamTopic Topic,
         string QuestionContent,
         int CorrectAnswerId
     )

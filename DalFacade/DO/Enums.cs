@@ -1,20 +1,11 @@
 ﻿namespace DalFacade.DO;
-
-
-public enum ExamTopicTest
+public enum ExamTopic
 {
-    MATH = 0,
-    ENGLISH = 1,
-    GEOGRAPHY = 2,
-    GRAMMAR = 3,
-    TECHNOLOGY = 4
-}
-
-public enum ExamTopicQuestion
-{
-    MATH = 0,
-    ENGLISH = 1,
-    TECHNOLOGY = 2
+    Math,
+    English,
+    Geography,
+    Grammar ,
+    Technology ,
 }
 
 public enum QuestionType { MultipleChoice = 0 }
