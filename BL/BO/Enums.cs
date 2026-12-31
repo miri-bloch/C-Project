@@ -7,6 +7,6 @@ namespace BL.BO
         English = 1,
         Geography = 2,
         Grammar = 3,
-        Technology = 4
+        Technology = 5
     }
 }
